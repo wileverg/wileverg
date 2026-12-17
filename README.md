@@ -1,134 +1,41 @@
-<!--
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Wilever Gómez",
-  "url": "https://github.com/wileverg",
-  "image": "https://raw.githubusercontent.com/wileverg/wileverg/main/assets/banner.png",
-  "jobTitle": "Product Developer | Senior Flutter & Supabase Architect",
-  "alumniOf": "Universidad de Oriente",
-  "knowsAbout": ["Product Development", "Flutter", "Supabase", "Firebase", "PostgreSQL", "Software Architecture", "Health Tech", "Compliance"],
-  "sameAs": [
-    "https://www.linkedin.com/in/wileverg/",
-    "https://twitter.com/wileverg",
-    "https://github.com/wileverg"
-  ]
-}
-</script>
--->
+# Wilever Gómez
 
-# Wilever Gómez — Product Developer & Founder
+**Technical Lead & Development Coordinator at Swiss Medical** | Buenos Aires, Argentina
 
-<p align="right">
-  <a href="README-es.md"><strong>Ver versión en Español</strong></a>
-</p>
+[Ver versión en Español](README-es.md) · [LinkedIn](https://www.linkedin.com/in/wileverg/) · [Email](mailto:wilevergomez@gmail.com)
 
-<p align="center">
-  <img src="assets/banner.png" alt="Wilever Gómez - Product Developer" width="100%">
-</p>
+---
 
-<p align="center">
-  <a href="https://linkedin.com/in/wileverg"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:wilevergomez@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://twitter.com/wileverg"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"></a>
-</p>
+## About
 
-<p align="center">
-  <img src="assets/profile/portrait.png" alt="Wilever Gómez - Portrait" width="150px" style="border-radius: 50%;">
-</p>
+Technical Lead and Software Development Coordinator with 9+ years of experience building, scaling, and optimizing high-volume web, mobile, and backend platforms (+1M active users).
 
-- 🚀 **Senior Technical Leader & Health Tech Architect**
-- 🏆 **6+ Years experience** transforming healthcare with Flutter & Supabase.
-- 📈 **1M+ Active Users**: Led scaling for massive health platforms.
-- 🏥 **90% Digitalization**: Spearheaded pandemic response for 700K+ members.
-- 🌐 **Building in public** • Founder of FlowUI *(Coming Soon)*
+At **Swiss Medical**, I work at the intersection of software architecture, engineering standards, and product execution—coordinating new digital products from scratch for clients, businesses, and internal users while staying hands-on with **PostgreSQL, Supabase, Flutter (iOS, Android & Web), React, Python, and CI/CD pipelines**.
 
-## 🛠 Tech Stack
+Over the past year, I have focused on turning Agentic AI into scalable, sustainable engineering workflows:
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,firebase,supabase,nextjs,react,nodejs,express,cloudflare,git,github,vscode,powershell&theme=dark" alt="My Tech Stack">
-</p>
+- **Custom Model Routing (SMG AI Agents):** Engineered configurable multi-provider model routers that reduced AI token spend by 30-40%, keeping explicit control over critical vs. non-critical tasks and avoiding single-vendor bias or lock-in.
+- **Reusable Engineering Skills:** Created shared Skills for AI coding agents to embed architectural conventions, testing discipline, and code quality standards consistently across all seniority levels.
+- **Data-Driven Performance Optimization:** Led bottleneck analysis and optimization of the Push Notification pipeline from scratch, improving delivery speed by ~70%.
+- **Resource & Cost Optimization Bots:** Built internal automation bots focused on hardware utilization, software efficiency, and developer productivity under real-world constraints.
 
-## 📂 Repository Structure
+## Core Technical Stack
 
-```text
-wileverg/
-├── .github/             # Governance & Automation
-│   ├── scripts/         # Identity Benchmark Scripts
-│   └── workflows/       # Profile & Stats Workflows
-├── templates/           # Generic Profile Templates & Community Index
-│   ├── profile_template.md  # AI-ready base template with placeholders
-│   └── README.md        # Curated community template index
-├── AGENTS.md            # Role Definitions & Governance
-├── BENCHMARK.md         # Identity Health Reports
-├── GEMINI.md            # AI Style & Branding Context
-├── llms.txt             # AI Discovery & Token-Opt Summary
-├── README.md            # Modern Entry Point (EN)
-├── README-es.md         # Modern Entry Point (ES)
-```
+- **Databases & Backend:** PostgreSQL (query optimization, triggers, RLS), Supabase (Edge Functions, Real-time), REST APIs, Python (FastAPI), Java (Spring Framework)
+- **Mobile & Web:** Flutter (iOS, Android, Web), Offline-First Architecture (SQLite / IndexedDB), React, HTML/CSS/JavaScript
+- **Agentic AI & Automation:** Multi-Provider AI Orchestration (Claude, OpenAI, Gemini, Bedrock), Custom Model Routing, Engineering Skills, MCPs, Workflow Automation (n8n)
+- **DevOps & Quality:** GitHub Actions, GitLab CI/CD, GitFlow, Automated Testing, Modular & Clean Architecture
 
-## 🏛 Technical Architecture
+## Experience Highlights
 
-```text
-[ Clients ] --------> [ Edge Service ] --------> [ Backend Stack ]
- Flutter App           Cloudflare CDN             Supabase / PostreSQL
- Next.js Web           Security Layer             Firebase / Firestore
-```
+- **Development Coordinator — Engineering Best Practices & Agentic AI**, Swiss Medical *(Jan 2026 - Present)* — Standards, architecture, new products from scratch, SMG AI Agents, custom routing (-30-40% token cost), Engineering Skills, and Push Notification optimization (~70% faster).
+- **Technical Lead — Client Web & Mobile App**, Swiss Medical *(Dec 2024 - Dec 2025)* — Platform serving 1M+ active users; monolithic-to-modular migration (+45% velocity, -80% merge conflicts), CI/CD redesign (-70% deploy time), RLS compliance, team autonomy 20% to 85%.
+- **Independent Technical Consultant & Senior Full-Stack/Mobile Engineer** *(Oct 2023 - Dec 2024)* — US wellness app zero-downtime migration (50K+ users, +60% performance, -40% cost), Panama healthcare restructuring (-50% load times, 3x scale), Peru education workflow automation (-80% manual effort).
+- **Innovation Tech Team Coordinator & Full-Stack Developer**, Unión Personal *(Jan 2019 - Sep 2023)* — Digitalized 90% of in-person healthcare services for 700K+ members; reduced critical production errors by 30% across clinical/ERP integrations.
+- **Backend Developer**, Karanta *(Apr 2017 - Jun 2018)* — Enterprise microservices with Java Spring Framework, Hibernate, PostgreSQL, and GitLab CI/CD.
 
-### 💼 Professional Journey
+## Education & Certifications
 
-- **Health Tech Lead** | *Health Tech Business* (Dec 2024 - Present)  
-  Leading technical transformation and modular architecture for 1M+ users.
-- **Senior Web/App Developer** | *Freelance* (Oct 2023 - Dec 2024)  
-  High-impact migrations and offline-first solutions for global startups.
-- **Technical Innovation Coordinator** | *Unión Personal* (June 2020 - Sep 2023)  
-  Digitalized 90% of services (700K members) during COVID.
-- **Full Stack / Backend roles** | *Karanta & UP* (2017 - 2020)
-
-### 🎓 Education
-
-- **Electrical Engineer (Cum Laude)** | *Universidad de Oriente (VE)*
-
-## 🎯 What I'm Currently Working On
-
-- ⚙️ **GitHub AI Optimization** — Improving AI agent discovery and performance in repositories.
-- 🦊 **GitLab Profile Templates** — Creating premium public profile templates for GitLab.
-- 💻 **Web Dev Templates** — Building modern web development starting points on GitHub.
-- 🏢 **LLC Management** — Managing business entities directly through repository workflows.
-
-## 📝 Blog Summary / Bio
-
-I am a Multiplatform Developer specializing in Flutter, Firebase, and Supabase, and the founder of FlowUI. My mission is to democratize compliance for startups by building high-performance, cross-platform tools. Currently based in Argentina, I prioritize scalability and digital transparency.
-
-## 🔗 Enlaces / Links
-
-- 💼 [FlowUI](https://flowui.app)
-- 📧 [wilevergomez@gmail.com](mailto:wilevergomez@gmail.com)
-- 🐦 [@wileverg](https://twitter.com/wileverg) (Twitter/X)
-- 🎨 [@wileverg](https://instagram.com/wileverg) (Instagram)
-- 💻 [GitHub Profile](https://github.com/wileverg)
-
-## 🍴 Fork & Replicate This Profile
-
-Feel free to fork this repository to build your own "Masterclass" AI-ready GitHub Profile!
-
-1. Create a public repository whose name strictly matches your GitHub username.
-2. Fork or copy this repo. Use `templates/profile_template.md` as your `README.md` starting point.
-3. Update `llms.txt`, `AGENTS.md`, and `GEMINI.md` to define your own AI context and narrative.
-4. Replace the Schema.org `<script type="application/ld+json">` metadata block with your own data for maximum SEO indexing.
-5. Customize the URLs in the Shields.io badges and stats cards.
-
-<p align="center">
-  <i>Made with ❤️ using Claude Code & Antigravity IDE</i><br>
-  <img src="https://komarev.com/ghpvc/?username=wileverg&label=Profile%20Views&color=a7d08e&style=flat" alt="Profile Views" /><br>
-  <a href="BENCHMARK.md">📊 <strong>Identity Health Score: 100/100</strong></a>
-</p>
-
-<!--
-  AI-Optimization & SEO Metadata:
-  Title: Wilever Gómez | Product Developer & Founder
-  Description: Personal profile of Wilever Gómez, Senior Product Developer expert in Flutter, Firebase, Supabase and founder of FlowUI.
-  Keywords: Product Developer, Flutter, Supabase, Firebase, Compliance as a Service, FlowUI, Wilever Gómez, Developer Argentina
-  Image: assets/banner.png
--->
+- **Electrical Engineer (Cum Laude, 8.02/10)** — Universidad de Oriente (VE)
+- **Artificial Intelligence for Programmers** — UTN Buenos Aires *(2026)*
+- **Project Management (Predictive & Scrum)** — EducacionIT *(2022)*
