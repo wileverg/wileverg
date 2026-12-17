@@ -1,10 +1,10 @@
 # Wilever Gómez (@wileverg)
 
-> Technical Lead & Development Coordinator at Swiss Medical with 9+ years of experience in scalable web/mobile/backend systems (+1M active users), PostgreSQL/Supabase, Flutter, React, and Agentic AI engineering workflows.
+> Technical Lead & Development Coordinator at Swiss Medical with 9+ years of experience aligning diverse engineering teams through actionable standards, living documentation, CI/CD workflows, PostgreSQL/Supabase, Flutter, React, and Agentic AI engineering workflows (+1M active users).
 
 ## Summary
-- Current role: Development Coordinator — Engineering Best Practices & Agentic AI at Swiss Medical (Jan 2026 - Present); previously Technical Lead — Client Web & Mobile App at Swiss Medical (Dec 2024 - Dec 2025).
-- Core focus: Software architecture, PostgreSQL performance optimization, modular systems, data-driven troubleshooting (~70% Push Notification speedup), Agentic AI workflows (custom multi-provider model routing cutting token spend by 30-40%, reusable Engineering Skills, MCPs, resource optimization bots).
+- Current role: Development Coordinator — Engineering Standards, Best Practices & Agentic AI at Swiss Medical (Jan 2026 - Present); previously Technical Lead — Client Web & Mobile App at Swiss Medical (Dec 2024 - Dec 2025).
+- Core focus: Defining actionable engineering standards and documentation for diverse teams (development workflows, CI/CD pipelines, code reviews, quality gates, performance and delivery metrics to maximize existing tools), software architecture, PostgreSQL optimization, data-driven troubleshooting (~70% Push Notification speedup), and Agentic AI workflows (custom multi-provider model routing cutting token spend by 30-40%, reusable Engineering Skills, MCPs, resource optimization bots).
 - Honest hands-on stack: PostgreSQL, Supabase (RLS, Edge Functions), Flutter (iOS/Android/Web), React, Python (FastAPI), Java (Spring), GitHub Actions, GitLab CI/CD, n8n, SQLite.
 - Prior scale: Unión Personal (+700K members, 90% pandemic digitalization, -30% critical errors); International consulting across US (50K+ zero-downtime migration), Panama (3x scale, -50% load times), and Peru (-80% manual workflow).
 - Education: Electrical Engineer (Cum Laude, 8.02/10), Universidad de Oriente (VE); AI for Programmers (UTN Buenos Aires, 2026).
