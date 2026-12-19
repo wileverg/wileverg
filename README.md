@@ -10,33 +10,32 @@
 
 Technical Lead and Software Development Coordinator with 9+ years of experience building, scaling, and optimizing high-volume web, mobile, and backend platforms (+1M active users).
 
-At **Swiss Medical**, I work at the intersection of software architecture, engineering standards, and product execution—aligning diverse engineering teams with actionable documentation, clear development and CI/CD workflows, and data-driven measurements while staying hands-on with **PostgreSQL, Supabase, Flutter (iOS, Android & Web), React, Python, and CI/CD pipelines**.
+At **Swiss Medical**, I work at the intersection of engineering standards, team coordination, and product execution. I align diverse teams around clear delivery workflows, actionable documentation, and practical Agentic AI adoption (**Business Agents**) so people spend less time on repetitive work and more time solving real business problems.
 
-Over the past year, I have focused on turning engineering best practices and Agentic AI into scalable, measurable workflows:
+Over the past year, my focus has been on practical, safe, and measurable AI engineering:
 
-- **Engineering Standards & Living Documentation:** Defined actionable standards covering development workflows, branching/PR conventions, CI/CD pipelines, and testing discipline so diverse squads stop working in silos and get maximum leverage from existing tools.
-- **Reusable Engineering Skills:** Created shared Skills for AI coding agents to embed architectural conventions, code quality standards, and best practices consistently across all seniority levels.
-- **Custom Model Routing (SMG AI Agents):** Engineered configurable multi-provider model routers that reduced AI token spend by 30-40%, keeping explicit control over critical vs. non-critical tasks and avoiding single-vendor bias or lock-in.
-- **Data-Driven Measurement & Optimization:** Led bottleneck instrumentation and optimization of the Push Notification pipeline from scratch, improving delivery speed by ~70%.
-- **Resource & Tool Optimization Bots:** Built internal automation and telemetry bots focused on measuring and maximizing hardware utilization, software efficiency, and developer productivity under real-world constraints.
+- **Cross-Team Workflows & Ready-to-Deploy:** Aligning architecture, engineering, DevOps, and development around clear phase gates and handoffs.
+- **Reusable Skills & Security:** Translating company documentation and best practices into reusable Skills for agents and teammates, with role separation, CI security checks, and mandatory human review.
+- **Multi-Provider Routing & Evaluations:** Configurable Business Harness (primary/backup roles) cutting token spend by 30-40%, paired with automated price-quality evaluations per task type.
+- **Junior Growth & Team Standards:** Helping junior developers ramp up faster and cover technical gaps while enabling seniors and tech leads to share practices consistently.
+- **Local Hardware Optimization:** Tooling and practices to maximize existing workstation resources and speed up local development.
 
-## Core Technical Stack
+## Core Areas & Technologies
 
-- **Engineering Standards & Delivery:** Technical Documentation, Development & CI/CD Workflows (GitHub Actions, GitLab CI), GitFlow, Code Reviews, Quality Gates, Automated Testing, Performance & Delivery Metrics
-- **Databases & Backend:** PostgreSQL (query optimization, triggers, RLS), Supabase (Edge Functions, Real-time), REST APIs, Python (FastAPI), Java (Spring Framework)
-- **Mobile & Web:** Flutter (iOS, Android, Web), Offline-First Architecture (SQLite / IndexedDB), React, HTML/CSS/JavaScript
-- **Agentic AI & Automation:** Multi-Provider AI Orchestration (Claude, OpenAI, Gemini, Bedrock), Custom Model Routing, Engineering Skills, MCPs, Workflow Automation (n8n)
+- **Leadership & Delivery:** Technical Leadership, Team Coordination, GitFlow, Code & Security Reviews, CI/CD Pipelines, Technical Documentation
+- **Agentic AI:** Business Agents, Business Harness, Multi-Provider AI (Claude, OpenAI, Gemini, Bedrock), Reusable Skills, Automated Price-Quality Evaluations
+- **Data, Cloud & Apps:** SQL, PostgreSQL, Supabase (RLS, Edge Functions), GCP, Firebase, FlutterFlow, Flutter, React, SQLite
 
 ## Experience Highlights
 
-- **Development Coordinator — Engineering Standards, Best Practices & Agentic AI**, Swiss Medical *(Jan 2026 - Present)* — Team-wide engineering standards and living documentation, dev & CI/CD workflows, new products from scratch, SMG AI Agents, custom routing (-30-40% token cost), Engineering Skills, and Push Notification optimization (~70% faster).
-- **Technical Lead — Client Web & Mobile App**, Swiss Medical *(Dec 2024 - Dec 2025)* — Platform serving 1M+ active users; aligned diverse cross-functional squad (autonomy 20% to 85%), monolithic-to-modular migration (+45% velocity, -80% merge conflicts), CI/CD redesign (-70% deploy time), PostgreSQL RLS compliance.
-- **Independent Technical Consultant & Senior Full-Stack/Mobile Engineer** *(Oct 2023 - Dec 2024)* — US wellness app zero-downtime migration (50K+ users, +60% performance, -40% cost), Panama healthcare restructuring (-50% load times, 3x scale), Peru education workflow automation (-80% manual effort).
-- **Innovation Tech Team Coordinator & Full-Stack Developer**, Unión Personal *(Jan 2019 - Sep 2023)* — Digitalized 90% of in-person healthcare services for 700K+ members under unified delivery standards; reduced critical production errors by 30% across clinical/ERP integrations.
-- **Backend Developer**, Karanta *(Apr 2017 - Jun 2018)* — Enterprise microservices with Java Spring Framework, Hibernate, PostgreSQL, and GitLab CI/CD.
+- **Development Coordinator — Agentic AI Adoption**, Swiss Medical *(Jan 2026 - Present | Hybrid)* — People/team coordination, ready-to-deploy workflows across architecture/engineering/DevOps/dev, Skills from existing docs with CI security checks, Business Harness routing (-30-40% tokens), junior growth, and local hardware optimization.
+- **Development Coordinator / Technical Lead**, Swiss Medical *(Dec 2024 - Dec 2025 | Hybrid)* — Delivery flow across analysts, developers, and QA (+1M active users), GitFlow, mobile CI/CD automation, web security headers & code-level speed improvements, appointment/benefits product improvements, and Push Notifications optimization (~70% faster via cleanup and token handling). Stack: Flutter, GCP, CI/CD, GitFlow, Security Headers, Push Notifications.
+- **Senior Full-Stack Web & Mobile Developer (Independent Consultant)** *(Oct 2023 - Dec 2024 | Remote)* — **Evolutioner** (US, 50K+ daily users, ~2-month migration from BuildFire to FlutterFlow/Supabase/custom code with zero downtime, no reinstall or re-login), **Curana** (Panama, 5K+ users, 4 apps in ~4 months with seamless user migration), and **Apprendo+** (Peru, maintenance & workflow automation).
+- **Innovation Tech Team Coordinator & Semi-Senior Full-Stack Developer**, Unión Personal *(Jan 2019 - Sep 2023)* — Platforms for 600K+ members, pandemic digitalization of in-person services, HMS/DataTech/Thinksoft/ERP integrations, and significantly reduced critical production errors.
+- **Backend Developer Junior**, Karanta *(Apr 2017 - Jun 2018)* — REST microservices with Java Spring Framework, Hibernate, PostgreSQL, and GitLab CI/CD.
 
 ## Education & Certifications
 
 - **Electrical Engineer (Cum Laude, 8.02/10)** — Universidad de Oriente (VE)
 - **Artificial Intelligence for Programmers** — UTN Buenos Aires *(2026)*
-- **Project Management (Predictive & Scrum)** — EducacionIT *(2022)*
+- **Project Management** — EducacionIT *(2022)*
