@@ -10,33 +10,32 @@
 
 Technical Lead y Coordinador de Desarrollo de Software con más de 9 años de experiencia construyendo, escalando y optimizando plataformas web, móviles y backend de alto volumen (+1M de usuarios activos).
 
-En **Swiss Medical** trabajo en la intersección entre arquitectura de software, estándares de ingeniería y ejecución de producto: alineo equipos diversos mediante documentación accionable, flujos claros de desarrollo y CI/CD, y mediciones basadas en datos, manteniendo trabajo hands-on en **PostgreSQL, Supabase, Flutter (iOS, Android y Web), React, Python y pipelines CI/CD**.
+En **Swiss Medical** trabajo en la intersección entre estándares de ingeniería, coordinación de equipos y ejecución de producto. Alineo equipos diversos con flujos claros de delivery, documentación accionable y adopción práctica de IA agéntica (**Business Agents**) para liberar tiempo de tareas repetitivas y enfocarse en problemas reales del negocio.
 
-Durante el último año me enfoqué en transformar las mejores prácticas de ingeniería y la IA Agéntica en flujos escalables y medibles:
+Durante el último año me enfoqué en llevar la IA agéntica a flujos reales, seguros y medibles:
 
-- **Estándares de Ingeniería y Documentación Viva:** Definición de estándares accionables para flujos de desarrollo, convenciones de PR/branching, pipelines CI/CD y disciplina de testing para alinear equipos heterogéneos y aprovechar al máximo las herramientas existentes.
-- **Skills Reutilizables de Ingeniería:** Creación de Skills compartidas para agentes de código que estandarizan convenciones de arquitectura, calidad de software y mejores prácticas en todos los niveles del equipo.
-- **Model Routing Propio (Agentes SMG):** Diseño de routers configurables multi-proveedor que redujeron entre un 30% y 40% el gasto en tokens, con control explícito de tareas críticas vs. no críticas y evitando el sesgo o dependencia de un único proveedor.
-- **Medición y Optimización basada en Datos:** Instrumentación de cuellos de botella y optimización desde cero del sistema de Push Notifications, mejorando la velocidad de entrega en ~70%.
-- **Bots de Optimización de Recursos y Herramientas:** Desarrollo de bots internos de telemetría y automatización orientados a medir y maximizar el aprovechamiento de hardware, eficiencia de software y productividad técnica bajo restricciones reales.
+- **Flujos y Ready-to-Deploy entre Áreas:** Alineación de criterios entre arquitectura, ingeniería, DevOps y desarrollo para definir cuándo una fase está lista para avanzar.
+- **Skills desde Documentación Vigente y Seguridad:** Traducción de documentación y mejores prácticas en Skills reutilizables para agentes y colaboradores, con separación de roles, controles de seguridad en CI y revisión humana obligatoria.
+- **Routing Multi-Proveedor y Evaluaciones:** Business Harness configurable (roles primario/respaldo) que redujo 30-40% el gasto en tokens, con evaluaciones automatizadas por relación precio-calidad en cada tarea.
+- **Crecimiento de Juniors y Calidad:** Intercambio de prácticas entre seniors y TLs para mejorar la calidad del código y acelerar la adaptación de perfiles junior.
+- **Optimización del Hardware Local:** Herramientas y criterios para aprovechar al máximo los recursos de las computadoras existentes.
 
-## Stack Técnico Principal
+## Áreas y Tecnologías
 
-- **Estándares de Ingeniería y Delivery:** Documentación Técnica, Flujos de Desarrollo y CI/CD (GitHub Actions, GitLab CI), GitFlow, Code Reviews, Quality Gates, Testing Automatizado, Métricas de Rendimiento y Entrega
-- **Bases de Datos y Backend:** PostgreSQL (optimización de queries, triggers, RLS), Supabase (Edge Functions, Real-time), APIs REST, Python (FastAPI), Java (Spring Framework)
-- **Mobile y Web:** Flutter (iOS, Android, Web), Arquitectura Offline-First (SQLite / IndexedDB), React, HTML/CSS/JavaScript
-- **IA Agéntica y Automatización:** Orquestación Multi-Proveedor (Claude, OpenAI, Gemini, Bedrock), Model Routing Propio, Engineering Skills, MCPs, Automatización de Workflows (n8n)
+- **Liderazgo y Delivery:** Liderazgo Técnico, Coordinación de Equipos, GitFlow, Code & Security Reviews, Pipelines CI/CD, Documentación Técnica
+- **IA Agéntica:** Business Agents, Business Harness, IA Multi-Proveedor (Claude, OpenAI, Gemini, Bedrock), Skills Reutilizables, Evaluaciones Automatizadas Precio-Calidad
+- **Datos, Cloud y Apps:** SQL, PostgreSQL, Supabase (RLS, Edge Functions), GCP, Firebase, FlutterFlow, Flutter, React, SQLite
 
 ## Trayectoria Destacada
 
-- **Coordinador de Desarrollo — Estándares de Ingeniería, Mejores Prácticas e IA Agéntica**, Swiss Medical *(Ene 2026 - Presente)* — Estándares de trabajo y documentación accionable, flujos de desarrollo y CI/CD, nuevos productos desde cero, Agentes SMG, model routing propio (-30-40% costo de tokens), Engineering Skills y optimización de Push Notifications (~70% más rápido).
-- **Coordinador / Líder Técnico — Web y App de Clientes**, Swiss Medical *(Dic 2024 - Dic 2025)* — Plataforma para +1M usuarios activos; alineación de equipo multidisciplinario (autonomía de 20% a 85%), migración monolítica a modular (+45% velocidad, -80% conflictos de merge), rediseño CI/CD (-70% tiempo de despliegue), cumplimiento RLS.
-- **Consultor Técnico Independiente e Ingeniero Senior Full-Stack/Mobile** *(Oct 2023 - Dic 2024)* — Migración sin downtime en app de wellness en EE.UU. (+50K usuarios, +60% rendimiento, -40% costos), reestructuración de plataforma de salud en Panamá (-50% tiempos de carga, 3x capacidad), automatización educativa en Perú (-80% trabajo manual).
-- **Coordinador de Equipo Técnico de Innovación y Desarrollador Full-Stack**, Unión Personal *(Ene 2019 - Sep 2023)* — Digitalización del 90% de gestiones presenciales para +700K afiliados bajo estándares unificados de entrega; reducción del 30% en errores críticos integrando sistemas clínicos y ERP.
-- **Desarrollador Backend**, Karanta *(Abr 2017 - Jun 2018)* — Microservicios empresariales con Java Spring Framework, Hibernate, PostgreSQL y GitLab CI/CD.
+- **Coordinador de Desarrollo — Adopción de IA Agéntica**, Swiss Medical *(Ene 2026 - Actualidad | Híbrido)* — Coordinación de personas y equipos, flujos ready-to-deploy entre arquitectura/ingeniería/DevOps/desarrollo, Skills con controles de seguridad en CI, routing Business Harness (-30-40% tokens), crecimiento de juniors y optimización de hardware local.
+- **Coordinador de Desarrollo / Líder Técnico**, Swiss Medical *(Dic 2024 - Dic 2025 | Híbrido)* — Flujo de delivery end-to-end entre analistas funcionales, desarrolladores y QA (+1M usuarios activos), GitFlow, CI/CD mobile, security headers y optimizaciones de carga web, mejoras en turnos/prestaciones y Push Notifications (~70% más rápido vía limpieza y manejo de tokens). Stack: Flutter, GCP, CI/CD, GitFlow, Security Headers, Push Notifications.
+- **Desarrollador Senior Full-Stack Web y Mobile (Consultor Independiente)** *(Oct 2023 - Dic 2024 | Remoto)* — **Evolutioner** (EE.UU., +50K usuarios diarios, migración en ~2 meses desde BuildFire a FlutterFlow/Supabase/código personalizado sin caídas ni reinstalación), **Curana** (Panamá, +5K usuarios, 4 apps en ~4 meses con migración sin perder cuentas) y **Apprendo+** (Perú, mantenimiento y automatización interna).
+- **Coordinador de Equipo Técnico de Innovación y Desarrollador Semi-Senior Full-Stack**, Unión Personal *(Ene 2019 - Sep 2023)* — Plataformas para +600K afiliados, digitalización de gestiones presenciales en pandemia, integraciones HMS/DataTech/Thinksoft/ERP y reducción significativa de errores críticos.
+- **Desarrollador Backend Junior**, Karanta *(Abr 2017 - Jun 2018)* — Microservicios REST con Java Spring Framework, Hibernate, PostgreSQL y GitLab CI/CD.
 
 ## Educación y Certificaciones
 
-- **Ingeniero Electricista (Cum Laude, 8.02/10)** — Universidad de Oriente (VE)
+- **Ingeniero Electricista (Cum Laude, 8,02/10)** — Universidad de Oriente (VE)
 - **Inteligencia Artificial para Programadores** — UTN Buenos Aires *(2026)*
-- **Gestión de Proyectos (Metodología Predictiva y Scrum)** — EducacionIT *(2022)*
+- **Gestión de Proyectos** — EducacionIT *(2022)*
