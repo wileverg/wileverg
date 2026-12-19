@@ -1,13 +1,13 @@
 # Wilever Gómez (@wileverg)
 
-> Technical Lead & Development Coordinator at Swiss Medical with 9+ years of experience aligning diverse engineering teams through actionable standards, living documentation, CI/CD workflows, PostgreSQL/Supabase, Flutter, React, and Agentic AI engineering workflows (+1M active users).
+> Technical Lead & Development Coordinator at Swiss Medical with 9+ years of experience in web, mobile, and backend platforms (+1M active users), engineering standards, delivery workflows, and practical Agentic AI / Business Agents adoption.
 
 ## Summary
-- Current role: Development Coordinator — Engineering Standards, Best Practices & Agentic AI at Swiss Medical (Jan 2026 - Present); previously Technical Lead — Client Web & Mobile App at Swiss Medical (Dec 2024 - Dec 2025).
-- Core focus: Defining actionable engineering standards and documentation for diverse teams (development workflows, CI/CD pipelines, code reviews, quality gates, performance and delivery metrics to maximize existing tools), software architecture, PostgreSQL optimization, data-driven troubleshooting (~70% Push Notification speedup), and Agentic AI workflows (custom multi-provider model routing cutting token spend by 30-40%, reusable Engineering Skills, MCPs, resource optimization bots).
-- Honest hands-on stack: PostgreSQL, Supabase (RLS, Edge Functions), Flutter (iOS/Android/Web), React, Python (FastAPI), Java (Spring), GitHub Actions, GitLab CI/CD, n8n, SQLite.
-- Prior scale: Unión Personal (+700K members, 90% pandemic digitalization, -30% critical errors); International consulting across US (50K+ zero-downtime migration), Panama (3x scale, -50% load times), and Peru (-80% manual workflow).
-- Education: Electrical Engineer (Cum Laude, 8.02/10), Universidad de Oriente (VE); AI for Programmers (UTN Buenos Aires, 2026).
+- Current role: Development Coordinator — Agentic AI Adoption at Swiss Medical (Jan 2026 - Present, Hybrid). Focus: cross-team ready-to-deploy workflows (architecture, engineering, DevOps, development), reusable Skills from internal docs with CI security checks and mandatory human review, configurable multi-provider Business Harness routing (-30-40% token spend), automated price-quality evaluations, junior ramp-up, and local workstation optimization.
+- Previous Swiss Medical role: Development Coordinator / Technical Lead (Dec 2024 - Dec 2025, Hybrid). End-to-end delivery workflow (functional analysts, developers, QA), GitFlow, mobile CI/CD automation, web security headers & code-level speed optimizations, appointment/benefits product improvements, Push Notifications (~70% faster via cleanup and token handling). Stack: Flutter, GCP, CI/CD, GitFlow, Security Headers, Push Notifications.
+- Independent Consulting (Oct 2023 - Dec 2024): Evolutioner (US, 50K+ daily users, ~2-month migration from BuildFire to FlutterFlow + Supabase + custom code, zero downtime/reinstall/re-login), Curana (Panama, 5K+ users, 4 apps in ~4 months, seamless user migration), Apprendo+ (Peru, maintenance & workflow automation).
+- Earlier: Unión Personal (Jan 2019 - Sep 2023, 600K+ members, pandemic digitalization, HMS/DataTech/Thinksoft/ERP integrations, significantly reduced critical errors); Karanta (Apr 2017 - Jun 2018, Java Spring, Hibernate, PostgreSQL, GitLab CI/CD).
+- Education: Electrical Engineer (Cum Laude, 8.02/10), Universidad de Oriente (VE); AI for Programmers (UTN Buenos Aires, 2026); Project Management (EducacionIT, 2022).
 
 ## Links
 - LinkedIn: https://www.linkedin.com/in/wileverg/
