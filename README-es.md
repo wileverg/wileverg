@@ -1,45 +1,54 @@
-# Wilever Gómez
+<p align="center">
+  <img src="assets/banner-es.svg" alt="Wilever Gómez — Technical Lead y Coordinador de Desarrollo" width="100%" />
+</p>
 
-**Technical Lead y Coordinador de Desarrollo en Swiss Medical** | Buenos Aires, Argentina
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/English-View%20version-166534?style=flat-square" alt="English version" /></a>
+  <a href="https://www.linkedin.com/in/wileverg/"><img src="https://img.shields.io/badge/LinkedIn-wileverg-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:wilevergomez@gmail.com"><img src="https://img.shields.io/badge/Email-wilevergomez%40gmail.com-166534?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.npmjs.com/package/generator-jhipster-coverb"><img src="https://img.shields.io/badge/npm-generator--jhipster--coverb%201.0.10-1f2937?style=flat-square&logo=npm&logoColor=white" alt="npm package" /></a>
+</p>
 
-[View English version](README.md) · [LinkedIn](https://www.linkedin.com/in/wileverg/) · [Email](mailto:wilevergomez@gmail.com)
-
----
+<table width="100%">
+  <tr>
+    <td align="center" width="20%"><strong>+9 años</strong><br/><sub>Ingeniería y Liderazgo</sub></td>
+    <td align="center" width="20%"><strong>+1M</strong><br/><sub>Usuarios Activos</sub></td>
+    <td align="center" width="20%"><strong>+600K</strong><br/><sub>Afiliados en Salud</sub></td>
+    <td align="center" width="20%"><strong>-30–40%</strong><br/><sub>Gasto en Tokens (Routing)</sub></td>
+    <td align="center" width="20%"><strong>~70%</strong><br/><sub>Push Notifications más rápidas</sub></td>
+  </tr>
+</table>
 
 ## Sobre mí
 
-Technical Lead y Coordinador de Desarrollo de Software con más de 9 años de experiencia construyendo, escalando y optimizando plataformas web, móviles y backend de alto volumen (+1M de usuarios activos).
+Technical Lead y Coordinador de Desarrollo de Software enfocado en la alineación de equipos diversos mediante estándares claros, flujos end-to-end y adopción práctica de **IA Agéntica** (**Business Agents**).
 
-En **Swiss Medical**, el foco está en la intersección entre estándares de ingeniería, coordinación de equipos y ejecución de producto: alineación de equipos diversos con flujos claros de delivery, documentación accionable y adopción práctica de IA agéntica (**Business Agents**) para liberar tiempo de tareas repetitivas y enfocarse en problemas reales del negocio.
-
-Foco reciente en llevar la IA agéntica a flujos reales, seguros y medibles:
-
-- **Flujos y Ready-to-Deploy entre Áreas:** Alineación de criterios entre arquitectura, ingeniería, DevOps y desarrollo para definir cuándo una fase está lista para avanzar.
-- **Skills, MCP y Seguridad:** Traducción de documentación y mejores prácticas en Skills reutilizables e integraciones MCP para agentes y colaboradores, con separación de roles, controles de seguridad en CI y revisión human-in-the-loop obligatoria.
-- **Routing Multi-Proveedor y Evaluaciones:** Diseño de Business Harness configurable (roles primario/respaldo en Claude, OpenAI, Gemini y AWS Bedrock) con reducción del 30-40% en gasto de tokens y evaluaciones automatizadas precio-calidad por tarea.
-- **Crecimiento de Juniors y Calidad:** Intercambio de prácticas entre seniors y TLs para mejorar la calidad del código y acelerar la adaptación de perfiles junior.
-- **Optimización del Hardware Local:** Herramientas y criterios para aprovechar al máximo los recursos de las computadoras existentes.
+En **Swiss Medical**, el foco está en la traducción de documentación viva en **Skills** reutilizables e integraciones **MCP** con controles de seguridad en CI, revisión **human-in-the-loop** obligatoria, routing multi-proveedor (**Claude, OpenAI, Gemini, AWS Bedrock**) y evaluaciones automatizadas precio-calidad para acelerar la entrega sin depender de un único proveedor.
 
 ## Áreas y Tecnologías
 
-- **Liderazgo y Delivery:** Liderazgo Técnico, Coordinación de Equipos, GitFlow, Code & Security Reviews, Pipelines CI/CD, Documentación Técnica
-- **IA Agéntica:** Business Agents, Business Harness, IA Multi-Proveedor (Claude, OpenAI, Gemini, AWS Bedrock), Skills Reutilizables, MCP, Revisión Human-in-the-Loop, Evaluaciones Automatizadas Precio-Calidad
-- **Datos, Cloud y Apps:** SQL, PostgreSQL, Supabase (RLS, Edge Functions), GCP, Firebase, FlutterFlow, Flutter, React, Java Spring, SQLite
+| Área | Tecnologías y Prácticas |
+| :--- | :--- |
+| **IA Agéntica** | Business Agents · Business Harness · MCP · Skills Reutilizables · Revisión Human-in-the-Loop · Evals Automatizadas Precio-Calidad · Claude · OpenAI · Gemini · AWS Bedrock |
+| **Liderazgo y Delivery** | Liderazgo Técnico · Coordinación de Equipos · Flujos Ready-to-Deploy · GitFlow · Code &amp; Security Reviews · CI/CD · Documentación Viva |
+| **Cloud, Datos y Apps** | GCP · PostgreSQL · Supabase (RLS, Edge Functions) · SQL · SQLite · Firebase · React · Java Spring · Flutter · FlutterFlow |
 
 ## Trayectoria Destacada
 
-- **Coordinador de Desarrollo — Adopción de IA Agéntica**, Swiss Medical *(Ene 2026 - Actualidad | Híbrido)* — Coordinación de personas y equipos, flujos ready-to-deploy entre arquitectura/ingeniería/DevOps/desarrollo, Skills e integraciones MCP con controles de seguridad en CI y revisión human-in-the-loop, routing Business Harness en Claude/OpenAI/Gemini/AWS Bedrock (-30-40% tokens), crecimiento de juniors y optimización de hardware local.
-- **Coordinador de Desarrollo / Líder Técnico**, Swiss Medical *(Dic 2024 - Dic 2025 | Híbrido)* — Flujo de delivery end-to-end entre analistas funcionales, desarrolladores y QA (+1M usuarios activos), GitFlow, CI/CD mobile, security headers y optimizaciones de carga web, mejoras en turnos/prestaciones y Push Notifications (~70% más rápido vía limpieza y manejo de tokens). Stack: Flutter, GCP, CI/CD, GitFlow, Security Headers, Push Notifications.
-- **Desarrollador Senior Full-Stack Web y Mobile (Consultor Independiente)** *(Oct 2023 - Dic 2024 | Remoto)* — **Evolutioner** (EE.UU., +50K usuarios diarios, migración en ~2 meses desde BuildFire a FlutterFlow y Supabase), **Curana** ([curana.app](https://www.curana.app/), Panamá, +5K usuarios, 4 apps en ~4 meses para cliente privado bajo NDA) y **Apprendo+** (Perú, mantenimiento y automatización interna).
-- **Coordinador de Equipo Técnico de Innovación y Desarrollador Semi-Senior Full-Stack**, Unión Personal *(Ene 2019 - Sep 2023)* — Plataformas para +600K afiliados, digitalización de gestiones presenciales en pandemia, integraciones HMS/DataTech/Thinksoft/ERP y reducción significativa de errores críticos optimizando queries, base de datos y logging.
-- **Desarrollador Backend Junior**, Karanta *(Abr 2017 - Jun 2018)* — Desarrollo de microservicios REST con Java Spring Framework, Hibernate, PostgreSQL y GitLab CI/CD bajo Scrum.
+| Período | Rol y Empresa | Impacto |
+| :--- | :--- | :--- |
+| **Ene 2026 – Actualidad** | **Coordinador de Desarrollo — IA Agéntica**<br/>Swiss Medical · Buenos Aires (Híbrido) | Alineación de flujos ready-to-deploy (arquitectura, ingeniería, DevOps y desarrollo) · traducción de docs en Skills e integraciones MCP con controles en CI y revisión human-in-the-loop · Business Harness multi-proveedor en Claude, OpenAI, Gemini y AWS Bedrock (-30–40% tokens) · adaptación de juniors y optimización de hardware local. |
+| **Dic 2024 – Dic 2025** | **Coordinador de Desarrollo / Líder Técnico**<br/>Swiss Medical · Buenos Aires (Híbrido) | Reestructuración del delivery end-to-end entre analistas, desarrolladores y QA (+1M usuarios activos) · GitFlow, CI/CD mobile, security headers y mejoras de carga web · evolución de turnos y prestaciones · optimización de Push Notifications (~70% más rápido vía limpieza de tokens). *(Flutter, GCP, CI/CD, GitFlow)* |
+| **Oct 2023 – Dic 2024** | **Consultor Full-Stack Senior**<br/>Freelance · Remoto (EE.UU., Panamá y Perú) | **Evolutioner** (+50K usuarios diarios, migración BuildFire → FlutterFlow y Supabase en ~2 meses) · **Curana** ([curana.app](https://www.curana.app/), +5K usuarios, 4 apps en ~4 meses para cliente privado bajo NDA) · **Apprendo+** (Perú, mantenimiento y automatización interna). |
+| **Ene 2019 – Sep 2023** | **Coordinador Técnico / Dev Full-Stack**<br/>Unión Personal · Buenos Aires | Liderazgo en digitalización para +600K afiliados · integraciones HMS, DataTech, Thinksoft y ERP · reducción significativa de errores críticos optimizando queries, base de datos y logging. *(Coordinador: Jun 2020 – Sep 2023)* |
+| **Abr 2017 – Jun 2018** | **Desarrollador Backend Junior**<br/>Karanta · Venezuela | Desarrollo de microservicios REST con Java Spring Framework, Hibernate, PostgreSQL y GitLab CI/CD bajo Scrum. |
 
 ## Open Source
 
-- **[`generator-jhipster-coverb`](https://www.npmjs.com/package/generator-jhipster-coverb)** *(npm, v1.0.10, 11 versiones, Oct 2018 - Jun 2019)* — CLI en Node.js para JHipster/Yeoman que genera componentes TypeScript React/Angular y tests unitarios.
+- **[`generator-jhipster-coverb`](https://www.npmjs.com/package/generator-jhipster-coverb)** *(npm · v1.0.10 · 11 versiones · Oct 2018 – Jun 2019)* — CLI en Node.js para JHipster/Yeoman que genera componentes TypeScript React/Angular y tests unitarios.
 - **[anomalyco/opencode#55550](https://github.com/anomalyco/opencode/issues/55550)** *(issue abierta de feature)* — Renovación automática de sesión AWS SSO al expirar tokens de Bedrock.
 
-## Educación y Certificaciones
+## Educación
 
 - **Ingeniero Electricista (Cum Laude, 8,02/10)** — Universidad de Oriente (VE)
 - **Inteligencia Artificial para Programadores** — UTN Buenos Aires *(2026)*
