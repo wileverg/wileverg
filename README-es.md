@@ -10,13 +10,13 @@
 
 Technical Lead y Coordinador de Desarrollo de Software con más de 9 años de experiencia construyendo, escalando y optimizando plataformas web, móviles y backend de alto volumen (+1M de usuarios activos).
 
-En **Swiss Medical** trabajo en la intersección entre estándares de ingeniería, coordinación de equipos y ejecución de producto. Alineo equipos diversos con flujos claros de delivery, documentación accionable y adopción práctica de IA agéntica (**Business Agents**) para liberar tiempo de tareas repetitivas y enfocarse en problemas reales del negocio.
+En **Swiss Medical**, el foco está en la intersección entre estándares de ingeniería, coordinación de equipos y ejecución de producto: alineación de equipos diversos con flujos claros de delivery, documentación accionable y adopción práctica de IA agéntica (**Business Agents**) para liberar tiempo de tareas repetitivas y enfocarse en problemas reales del negocio.
 
-Durante el último año me enfoqué en llevar la IA agéntica a flujos reales, seguros y medibles:
+Foco reciente en llevar la IA agéntica a flujos reales, seguros y medibles:
 
 - **Flujos y Ready-to-Deploy entre Áreas:** Alineación de criterios entre arquitectura, ingeniería, DevOps y desarrollo para definir cuándo una fase está lista para avanzar.
 - **Skills desde Documentación Vigente y Seguridad:** Traducción de documentación y mejores prácticas en Skills reutilizables para agentes y colaboradores, con separación de roles, controles de seguridad en CI y revisión humana obligatoria.
-- **Routing Multi-Proveedor y Evaluaciones:** Business Harness configurable (roles primario/respaldo) que redujo 30-40% el gasto en tokens, con evaluaciones automatizadas por relación precio-calidad en cada tarea.
+- **Routing Multi-Proveedor y Evaluaciones:** Diseño de Business Harness configurable (roles primario/respaldo) con reducción del 30-40% en gasto de tokens, con evaluaciones automatizadas por relación precio-calidad en cada tarea.
 - **Crecimiento de Juniors y Calidad:** Intercambio de prácticas entre seniors y TLs para mejorar la calidad del código y acelerar la adaptación de perfiles junior.
 - **Optimización del Hardware Local:** Herramientas y criterios para aprovechar al máximo los recursos de las computadoras existentes.
 
