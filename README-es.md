@@ -37,7 +37,7 @@ Foco reciente en llevar la IA agéntica a flujos reales, seguros y medibles:
 ## Open Source
 
 - **[`generator-jhipster-coverb`](https://www.npmjs.com/package/generator-jhipster-coverb)** *(npm, v1.0.10, 11 versiones, Oct 2018 - Jun 2019)* — CLI en Node.js para JHipster/Yeoman que genera componentes TypeScript React/Angular y tests unitarios.
-- **[anomalyco/opencode#55550](https://github.com/anomalyco/opencode/issues/55550)** *(propuesta abierta en revisión)* — Corrección de auto-refresh para AWS SSO.
+- **[anomalyco/opencode#55550](https://github.com/anomalyco/opencode/issues/55550)** *(issue abierta de feature)* — Renovación automática de sesión AWS SSO al expirar tokens de Bedrock.
 
 ## Educación y Certificaciones
 
