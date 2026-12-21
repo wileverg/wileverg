@@ -35,13 +35,31 @@ At **Swiss Medical**, I translate living documentation into reusable **Skills** 
 
 ## Experience Highlights
 
-| Period | Role &amp; Company | Impact |
-| :--- | :--- | :--- |
-| **Jan 2026 – Present** | **Development Coordinator — Agentic AI**<br/>Swiss Medical · Buenos Aires (Hybrid) | Cross-team ready-to-deploy workflows (architecture, engineering, DevOps, dev) · Skills &amp; MCP integrations with CI security checks and human-in-the-loop review · Business Harness routing across Claude, OpenAI, Gemini &amp; AWS Bedrock (-30–40% token spend) · junior ramp-up &amp; local hardware optimization. |
-| **Dec 2024 – Dec 2025** | **Development Coordinator / Tech Lead**<br/>Swiss Medical · Buenos Aires (Hybrid) | End-to-end delivery across analysts, developers &amp; QA (+1M active users) · GitFlow, mobile CI/CD, web security headers &amp; load-speed fixes · scheduling &amp; benefits improvements · Push Notifications ~70% faster via token cleanup. *(Flutter, GCP, CI/CD, GitFlow)* |
-| **Oct 2023 – Dec 2024** | **Senior Full-Stack Consultant**<br/>Freelance · Remote (US, Panama &amp; Peru) | **Evolutioner** (50K+ daily users, ~2-month migration BuildFire → FlutterFlow &amp; Supabase) · **Curana** ([curana.app](https://www.curana.app/), 5K+ users, 4 apps in ~4 months, private client under NDA) · **Apprendo+** (Peru, maintenance &amp; workflow automation). |
-| **Jan 2019 – Sep 2023** | **Tech Coordinator / Full-Stack Dev**<br/>Unión Personal · Buenos Aires | Platforms for 600K+ members · digitalization of in-person services · HMS, DataTech, Thinksoft &amp; ERP integrations · significantly reduced critical production errors via SQL tuning, DB fixes &amp; logging. *(Coordinator: Jun 2020 – Sep 2023)* |
-| **Apr 2017 – Jun 2018** | **Junior Backend Developer**<br/>Karanta · Venezuela | REST microservices with Java Spring Framework, Hibernate, PostgreSQL &amp; GitLab CI/CD under Scrum. |
+**Development Coordinator — Agentic AI** · Swiss Medical  
+<sub>`Jan 2026 – Present` · Buenos Aires (Hybrid)</sub>
+- Cross-team ready-to-deploy workflows across architecture, engineering, DevOps, and development.
+- Reusable Skills and MCP integrations from living docs with CI security checks and human-in-the-loop review.
+- Business Harness routing across Claude, OpenAI, Gemini &amp; AWS Bedrock (-30–40% token spend), plus junior ramp-up and local hardware optimization.
+
+**Development Coordinator / Tech Lead** · Swiss Medical  
+<sub>`Dec 2024 – Dec 2025` · Buenos Aires (Hybrid) · 1M+ active users · Flutter, GCP, CI/CD, GitFlow</sub>
+- End-to-end delivery across analysts, developers &amp; QA; GitFlow, mobile CI/CD, web security headers &amp; load-speed improvements.
+- Scheduling &amp; benefits product improvements; Push Notifications ~70% faster via token cleanup.
+
+**Senior Full-Stack Consultant** · Freelance  
+<sub>`Oct 2023 – Dec 2024` · Remote (US, Panama &amp; Peru)</sub>
+- **Evolutioner** (50K+ daily users): ~2-month migration from BuildFire to FlutterFlow &amp; Supabase.
+- **Curana** ([curana.app](https://www.curana.app/), 5K+ users): 4 apps in ~4 months (private client under NDA).
+- **Apprendo+** (Peru): platform maintenance &amp; internal workflow automation.
+
+**Tech Coordinator / Full-Stack Dev** · Unión Personal  
+<sub>`Jan 2019 – Sep 2023` · Buenos Aires · Coordinator: Jun 2020 – Sep 2023</sub>
+- Platforms for 600K+ members, digitalization of in-person services, and HMS, DataTech, Thinksoft &amp; ERP integrations.
+- Significantly reduced critical production errors via SQL tuning, DB fixes &amp; logging.
+
+**Junior Backend Developer** · Karanta  
+<sub>`Apr 2017 – Jun 2018` · Venezuela</sub>
+- REST microservices with Java Spring Framework, Hibernate, PostgreSQL &amp; GitLab CI/CD under Scrum.
 
 ## Open Source
 
