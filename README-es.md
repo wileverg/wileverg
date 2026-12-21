@@ -35,13 +35,31 @@ En **Swiss Medical**, el foco está en la traducción de documentación viva en 
 
 ## Trayectoria Destacada
 
-| Período | Rol y Empresa | Impacto |
-| :--- | :--- | :--- |
-| **Ene 2026 – Actualidad** | **Coordinador de Desarrollo — IA Agéntica**<br/>Swiss Medical · Buenos Aires (Híbrido) | Alineación de flujos ready-to-deploy (arquitectura, ingeniería, DevOps y desarrollo) · traducción de docs en Skills e integraciones MCP con controles en CI y revisión human-in-the-loop · Business Harness multi-proveedor en Claude, OpenAI, Gemini y AWS Bedrock (-30–40% tokens) · adaptación de juniors y optimización de hardware local. |
-| **Dic 2024 – Dic 2025** | **Coordinador de Desarrollo / Líder Técnico**<br/>Swiss Medical · Buenos Aires (Híbrido) | Reestructuración del delivery end-to-end entre analistas, desarrolladores y QA (+1M usuarios activos) · GitFlow, CI/CD mobile, security headers y mejoras de carga web · evolución de turnos y prestaciones · optimización de Push Notifications (~70% más rápido vía limpieza de tokens). *(Flutter, GCP, CI/CD, GitFlow)* |
-| **Oct 2023 – Dic 2024** | **Consultor Full-Stack Senior**<br/>Freelance · Remoto (EE.UU., Panamá y Perú) | **Evolutioner** (+50K usuarios diarios, migración BuildFire → FlutterFlow y Supabase en ~2 meses) · **Curana** ([curana.app](https://www.curana.app/), +5K usuarios, 4 apps en ~4 meses para cliente privado bajo NDA) · **Apprendo+** (Perú, mantenimiento y automatización interna). |
-| **Ene 2019 – Sep 2023** | **Coordinador Técnico / Dev Full-Stack**<br/>Unión Personal · Buenos Aires | Liderazgo en digitalización para +600K afiliados · integraciones HMS, DataTech, Thinksoft y ERP · reducción significativa de errores críticos optimizando queries, base de datos y logging. *(Coordinador: Jun 2020 – Sep 2023)* |
-| **Abr 2017 – Jun 2018** | **Desarrollador Backend Junior**<br/>Karanta · Venezuela | Desarrollo de microservicios REST con Java Spring Framework, Hibernate, PostgreSQL y GitLab CI/CD bajo Scrum. |
+**Coordinador de Desarrollo — IA Agéntica** · Swiss Medical  
+<sub>`Ene 2026 – Actualidad` · Buenos Aires (Híbrido)</sub>
+- Alineación de flujos ready-to-deploy entre arquitectura, ingeniería, DevOps y desarrollo.
+- Traducción de documentación viva en Skills e integraciones MCP con controles de seguridad en CI y revisión human-in-the-loop.
+- Diseño de Business Harness multi-proveedor en Claude, OpenAI, Gemini y AWS Bedrock (-30–40% tokens), adaptación de juniors y optimización de hardware local.
+
+**Coordinador de Desarrollo / Líder Técnico** · Swiss Medical  
+<sub>`Dic 2024 – Dic 2025` · Buenos Aires (Híbrido) · +1M usuarios activos · Flutter, GCP, CI/CD, GitFlow</sub>
+- Reestructuración del delivery end-to-end (analistas, desarrolladores y QA); GitFlow, CI/CD mobile, security headers y mejoras de carga web.
+- Evolución de turnos y prestaciones; optimización de Push Notifications (~70% más rápido vía limpieza de tokens).
+
+**Consultor Full-Stack Senior** · Freelance  
+<sub>`Oct 2023 – Dic 2024` · Remoto (EE.UU., Panamá y Perú)</sub>
+- **Evolutioner** (+50K usuarios diarios): migración BuildFire → FlutterFlow y Supabase en ~2 meses.
+- **Curana** ([curana.app](https://www.curana.app/), +5K usuarios): entrega de 4 apps en ~4 meses (cliente privado bajo NDA).
+- **Apprendo+** (Perú): mantenimiento continuo de plataforma y automatización interna.
+
+**Coordinador Técnico / Dev Full-Stack** · Unión Personal  
+<sub>`Ene 2019 – Sep 2023` · Buenos Aires · Coordinador: Jun 2020 – Sep 2023</sub>
+- Liderazgo en digitalización para +600K afiliados e integraciones HMS, DataTech, Thinksoft y ERP.
+- Reducción significativa de errores críticos optimizando queries, base de datos y logging.
+
+**Desarrollador Backend Junior** · Karanta  
+<sub>`Abr 2017 – Jun 2018` · Venezuela</sub>
+- Desarrollo de microservicios REST con Java Spring Framework, Hibernate, PostgreSQL y GitLab CI/CD bajo Scrum.
 
 ## Open Source
 
