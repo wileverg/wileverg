@@ -37,7 +37,7 @@ Over the past year, my focus has been on practical, safe, and measurable AI engi
 ## Open Source
 
 - **[`generator-jhipster-coverb`](https://www.npmjs.com/package/generator-jhipster-coverb)** *(npm, v1.0.10, 11 versions, Oct 2018 - Jun 2019)* — Node.js JHipster/Yeoman CLI generating TypeScript React/Angular components and unit tests.
-- **[anomalyco/opencode#55550](https://github.com/anomalyco/opencode/issues/55550)** *(open proposal, awaiting maintainer review)* — AWS SSO auto-refresh fix.
+- **[anomalyco/opencode#55550](https://github.com/anomalyco/opencode/issues/55550)** *(open feature issue)* — Re-running AWS SSO login automatically when Bedrock SSO tokens expire.
 
 ## Education & Certifications
 
