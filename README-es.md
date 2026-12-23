@@ -21,7 +21,7 @@
 
 ## Sobre mí
 
-Technical Lead y Coordinador de Desarrollo de Software enfocado en la alineación de equipos diversos mediante estándares claros, flujos end-to-end y adopción práctica de **IA Agéntica** (**Business Agents**).
+Technical Lead y Coordinador de Desarrollo de Software enfocado en la alineación de equipos diversos mediante estándares claros, flujos end-to-end y adopción práctica de **IA Agéntica para flujos de desarrollo** (**Business Agents**).
 
 En **Swiss Medical**, el foco está en la traducción de documentación viva en **Skills** reutilizables e integraciones **MCP** con controles de seguridad en CI, revisión **human-in-the-loop** obligatoria, routing multi-proveedor (**Claude, OpenAI, Gemini, AWS Bedrock**) y evaluaciones automatizadas precio-calidad para acelerar la entrega sin depender de un único proveedor.
 
@@ -37,14 +37,14 @@ En **Swiss Medical**, el foco está en la traducción de documentación viva en 
 
 **Coordinador de Desarrollo — IA Agéntica** · Swiss Medical  
 <sub>`Ene 2026 – Actualidad` · Buenos Aires (Híbrido)</sub>
-- Alineación de flujos ready-to-deploy entre arquitectura, ingeniería, DevOps y desarrollo.
-- Traducción de documentación viva en Skills e integraciones MCP con controles de seguridad en CI y revisión human-in-the-loop.
+- Liderazgo horizontal cross-company alineando Arquitectura, Infraestructura, Seguridad, DevOps y POs en flujos ready-to-deploy, consensos y criterios de desbloqueo.
+- Adopción de agentes de IA para flujos de desarrollo (no agentes en producción para usuario final): documentación viva convertida en Skills reutilizables, MCP, controles de seguridad en CI y revisión human-in-the-loop.
 - Diseño de Business Harness multi-proveedor en Claude, OpenAI, Gemini y AWS Bedrock (-30–40% tokens), adaptación de juniors y optimización de hardware local.
 
 **Coordinador de Desarrollo / Líder Técnico** · Swiss Medical  
 <sub>`Dic 2024 – Dic 2025` · Buenos Aires (Híbrido) · +1M usuarios activos · Flutter, GCP, CI/CD, GitFlow</sub>
 - Reestructuración del delivery end-to-end (analistas, desarrolladores y QA); GitFlow, CI/CD mobile, security headers y mejoras de carga web.
-- Evolución de turnos y prestaciones; optimización de Push Notifications (~70% más rápido vía limpieza de tokens).
+- Ownership de producto en app clientes, portal corporativo y webs de autogestión; Design System accesible (Flutter, iOS/Android) y coordinación cross-company de Firebase Push Notifications (~70% más rápido vía limpieza de tokens).
 
 **Consultor Full-Stack Senior** · Freelance  
 <sub>`Oct 2023 – Dic 2024` · Remoto (EE.UU., Panamá y Perú)</sub>
@@ -54,12 +54,12 @@ En **Swiss Medical**, el foco está en la traducción de documentación viva en 
 
 **Coordinador Técnico / Dev Full-Stack** · Unión Personal  
 <sub>`Ene 2019 – Sep 2023` · Buenos Aires · Coordinador: Jun 2020 – Sep 2023</sub>
-- Liderazgo en digitalización para +600K afiliados e integraciones HMS, DataTech, Thinksoft y ERP.
+- Liderazgo por influencia con negocio, operaciones, seguridad externa y equipos internos/externos para +600K afiliados (3 centros médicos y 2 portales); integraciones HMS, DataTech, Thinksoft y ERP.
 - Reducción significativa de errores críticos optimizando queries, base de datos y logging.
 
 **Desarrollador Backend Junior** · Karanta  
 <sub>`Abr 2017 – Jun 2018` · Venezuela</sub>
-- Desarrollo de microservicios REST con Java Spring Framework, Hibernate, PostgreSQL y GitLab CI/CD bajo Scrum.
+- Traducción de requerimientos de negocio en MVPs, especificaciones técnicas y guías de equipo; microservicios REST con Java Spring Framework, Hibernate, PostgreSQL y GitLab CI/CD bajo Scrum.
 
 ## Open Source
 
