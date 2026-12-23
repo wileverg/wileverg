@@ -21,7 +21,7 @@
 
 ## About
 
-Technical Lead and Software Development Coordinator focused on aligning diverse engineering teams with clear standards, end-to-end delivery workflows, and practical **Agentic AI** adoption (**Business Agents**).
+Technical Lead and Software Development Coordinator focused on aligning diverse engineering teams with clear standards, end-to-end delivery workflows, and practical **Agentic AI** adoption for **software development workflows** (**Business Agents**).
 
 At **Swiss Medical**, I translate living documentation into reusable **Skills** and **MCP** integrations with CI security checks, mandatory **human-in-the-loop** review, multi-provider routing (**Claude, OpenAI, Gemini, AWS Bedrock**), and automated price-quality evaluations so teams ship faster without lock-in or black-box spend.
 
@@ -37,14 +37,14 @@ At **Swiss Medical**, I translate living documentation into reusable **Skills** 
 
 **Development Coordinator — Agentic AI** · Swiss Medical  
 <sub>`Jan 2026 – Present` · Buenos Aires (Hybrid)</sub>
-- Cross-team ready-to-deploy workflows across architecture, engineering, DevOps, and development.
-- Reusable Skills and MCP integrations from living docs with CI security checks and human-in-the-loop review.
+- Cross-company horizontal leadership aligning Architecture, Infrastructure, Security, DevOps, and Product Owners on ready-to-deploy flows, consensus, and unblock criteria.
+- Adoption of AI agents for software development workflows (not customer-facing production agents): living docs turned into reusable Skills, MCP integrations, CI security checks, and human-in-the-loop review.
 - Business Harness routing across Claude, OpenAI, Gemini &amp; AWS Bedrock (-30–40% token spend), plus junior ramp-up and local hardware optimization.
 
 **Development Coordinator / Tech Lead** · Swiss Medical  
 <sub>`Dec 2024 – Dec 2025` · Buenos Aires (Hybrid) · 1M+ active users · Flutter, GCP, CI/CD, GitFlow</sub>
 - End-to-end delivery across analysts, developers &amp; QA; GitFlow, mobile CI/CD, web security headers &amp; load-speed improvements.
-- Scheduling &amp; benefits product improvements; Push Notifications ~70% faster via token cleanup.
+- Product ownership across client app, corporate portal, and commercial self-service web; accessible Design System (Flutter, iOS/Android) and cross-company Firebase Push Notifications (~70% faster via token cleanup).
 
 **Senior Full-Stack Consultant** · Freelance  
 <sub>`Oct 2023 – Dec 2024` · Remote (US, Panama &amp; Peru)</sub>
@@ -54,12 +54,12 @@ At **Swiss Medical**, I translate living documentation into reusable **Skills** 
 
 **Tech Coordinator / Full-Stack Dev** · Unión Personal  
 <sub>`Jan 2019 – Sep 2023` · Buenos Aires · Coordinator: Jun 2020 – Sep 2023</sub>
-- Platforms for 600K+ members, digitalization of in-person services, and HMS, DataTech, Thinksoft &amp; ERP integrations.
+- Leadership by influence across business, operations, external security, and internal/external teams for 600K+ members (3 medical centers, 2 self-service portals); HMS, DataTech, Thinksoft &amp; ERP integrations.
 - Significantly reduced critical production errors via SQL tuning, DB fixes &amp; logging.
 
 **Junior Backend Developer** · Karanta  
 <sub>`Apr 2017 – Jun 2018` · Venezuela</sub>
-- REST microservices with Java Spring Framework, Hibernate, PostgreSQL &amp; GitLab CI/CD under Scrum.
+- Translated business requirements into MVPs, technical specs, and team guides; REST microservices with Java Spring Framework, Hibernate, PostgreSQL &amp; GitLab CI/CD under Scrum.
 
 ## Open Source
 
